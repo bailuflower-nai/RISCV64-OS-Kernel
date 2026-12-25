@@ -1,0 +1,9 @@
+build/
+kernel-rv
+kernel-la
+kernel.bin
+*.img
+*.dtb
+*.dts
+.DS_Store
+.vscode/
